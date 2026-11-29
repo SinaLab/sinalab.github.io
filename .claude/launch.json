@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "cd /private/tmp/claude-502/-Users-dr-mustafai-jarrar-Library-CloudStorage-Dropbox-BZU-Sina-Mustafa-Jarrar-DDownloads-sinalab-github-io/d9bfdec5-1e76-41e4-90ed-058bd81e43a7/scratchpad/site && exec python3 -m http.server 8765"],
+      "port": 8765
+    }
+  ]
+}

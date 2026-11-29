@@ -512,127 +512,91 @@ The Workshop Organizers
   </section>-->
   <section id="organizers" class="bg-light">
     <style>
-        #organizers {
-            background-color: #eeeeee;
+        #organizers { background-color: #eeeeee; }
+        #organizers .org-wrap { max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+        #organizers .org-sub {
+            display: flex; align-items: center; gap: 14px; margin: 0 0 16px;
+            font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #23a99e;
         }
-        /* up to 5 organizers per row on wide screens */
-        @media (min-width: 1200px) {
-            #organizers .org-col {
-                flex: 0 0 20%;
-                max-width: 20%;
-            }
+        #organizers .org-sub::before, #organizers .org-sub::after { content: ""; flex: 1; height: 1px; background: #d4d4d4; }
+        #organizers .org-sub.adv { color: #888; margin-top: 30px; }
+        #organizers .org-row { --gap: 12px; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
+        #organizers .org-card {
+            width: calc((100% - 6 * var(--gap)) / 7); max-width: 122px; background: #fff; border-radius: 10px;
+            overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08); transition: transform .2s, box-shadow .2s; text-align: left;
         }
+        #organizers .org-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+        #organizers .org-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 25%; display: block; }
+        #organizers .org-body { padding: 7px 8px 9px; }
+        #organizers .org-role { font-size: .56rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #23a99e; margin-bottom: 2px; }
+        #organizers .org-body h4 { font-size: .8rem; line-height: 1.2; margin: 0 0 2px; font-weight: 600; text-transform: none; }
+        #organizers .org-body h4 a { color: #3d3d3d; }
+        #organizers .org-body h4 a:hover { color: #23a99e; text-decoration: none; }
+        #organizers .org-body p { font-size: .66rem; line-height: 1.3; color: #6c757d; margin: 0; }
+        @media (max-width: 900px) { #organizers .org-card { width: calc((100% - 3 * var(--gap)) / 4); } }
+        @media (max-width: 560px) { #organizers .org-card { width: calc((100% - 2 * var(--gap)) / 3); } #organizers .org-body p { display: none; } }
     </style>
-    <div class="container2">
+    <div class="org-wrap">
         <div class="row">
             <div class="col-lg-12 text-center" style="padding-bottom: 20px;">
                 <h2 class="section-heading">Organizers</h2>
             </div>
         </div>
 
-        <div class="row justify-content-center align-items-start">
-            <div class="col-6 col-md-4 col-lg-3 org-col">
-                <div class="team-member">
-                    <img src="img/team/mustafa.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="http://www.jarrar.info">Mustafa Jarrar</a></h4>
-                    <p class="text-muted">Hamad Bin Khalifa University, Qatar <br> Birzeit University, Palestine</p>
+        <div class="org-sub">Organizing Committee</div>
+        <div class="org-row">
+                <div class="org-card">
+                    <img src="img/team/mustafa.jpg" alt="Mustafa Jarrar" loading="lazy">
+                    <div class="org-body"><div class="org-role">General Chair</div><h4><a target="_blank" rel="noopener" href="http://www.jarrar.info">Mustafa Jarrar</a></h4><p>Hamad Bin Khalifa University, Qatar <br> Birzeit University, Palestine</p></div>
                 </div>
-            </div>
-            <div class="col-6 col-md-4 col-lg-3 org-col">
-			<div class="team-member">
-                    <img src="img/team/khalil.PNG" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://www.uva.nl/en/profile/s/i/k.simaan/k.simaan.html?cb">Khalil Simaan</a></h4>
-                    <p class="text-muted">University of Amsterdam</p>
+                <div class="org-card">
+                    <img src="img/team/mo.jpg" alt="Mo El-Haj" loading="lazy">
+                    <div class="org-body"><div class="org-role">Program Chair</div><h4><a target="_blank" rel="noopener" href="http://elhaj.uk">Mo El-Haj</a></h4><p>Lancaster University, UK</p></div>
                 </div>
-            </div>
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <!--<div class="team-member">
-                    <img src="img/team/haddad.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://www.ugr.es/en/staff/amal-haddad-haddad">Amal Haddad</a></h4>
-                    <p class="text-muted">University of Granada, Spain</p>
-                </div>-->
-				<div class="team-member">
-                    <img src="img/team/bashar.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://www.citystgeorges.ac.uk/about/people/academics/bashar-nuseibeh">Bashar Nuseibeh</a></h4>
-                    <p class="text-muted">University of London, UK</p>
+                <div class="org-card">
+                    <img src="img/team/samir-abdaljalil.jpg" alt="Samir Abdaljalil" loading="lazy">
+                    <div class="org-body"><div class="org-role">Program Chair</div><h4><a target="_blank" rel="noopener" href="https://aclanthology.org/people/samir-abdaljalil">Samir Abdaljalil</a></h4><p>Texas A&amp;M University, College Station, TX, USA</p></div>
                 </div>
-            </div>
-            <div class="col-6 col-md-4 col-lg-3 org-col">
-			    <div class="team-member">
-                    <img src="img/team/mo.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="http://elhaj.uk">Mo El-Haj</a></h4>
-                    <p class="text-muted">Lancaster University, UK</p>
+                <div class="org-card">
+                    <img src="img/team/Ayat_Hamdan.jpg" alt="Ayat Hamdan" loading="lazy">
+                    <div class="org-body"><div class="org-role">Program Chair</div><h4><a target="_blank" rel="noopener" href="https://www.dohainstitute.org/en/Pages/SearchPage.aspx?ACRPSAuthor=Ayat%20Hamdan&Path=https://www.dohainstitute.org/en&#k=#l=1033">Ayat Hamdan</a></h4><p>Arab Center for Research and Policy Studies, Qatar</p></div>
                 </div>
-            </div>
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <div class="team-member">
-                    <img src="img/team/samir-abdaljalil.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://aclanthology.org/people/samir-abdaljalil">Samir Abdaljalil</a></h4>
-                    <p class="text-muted">Texas A&amp;M University, College Station, TX, USA</p>
+                <div class="org-card">
+                    <img src="img/team/basel-barakat.jpg" alt="Basel Barakat" loading="lazy">
+                    <div class="org-body"><div class="org-role">Shared Task Chair</div><h4><a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=Nxk_QjgAAAAJ&hl=en">Basel Barakat</a></h4><p>Goldsmiths, University of London, UK</p></div>
                 </div>
-            </div>
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <div class="team-member">
-                    <img src="img/team/paul.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://www.lancaster.ac.uk/security-lancaster/people/paul-rayson">Paul Rayson</a></h4>
-                    <p class="text-muted">Lancaster University, UK</p>
+                <div class="org-card">
+                    <img src="img/team/khalid-alkhatib.jpg" alt="Khalid Al-Khatib" loading="lazy">
+                    <div class="org-body"><div class="org-role">Shared Task Chair</div><h4><a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=mcOX6PYAAAAJ&hl=en">Khalid Al-Khatib</a></h4><p>University of Groningen, Netherlands</p></div>
                 </div>
-            </div>
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <div class="team-member">
-                    <img src="img/team/serin.PNG" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://psut.edu.jo/en/staff/professor/dr-serin-atiani">Serin Atiani</a></h4>
-                    <p class="text-muted">Princess Sumaya University, Jordan</p>
+                <div class="org-card">
+                    <img src="img/team/serin.PNG" alt="Serin Atiani" loading="lazy">
+                    <div class="org-body"><div class="org-role">Sponsorship Chair</div><h4><a target="_blank" rel="noopener" href="https://psut.edu.jo/en/staff/professor/dr-serin-atiani">Serin Atiani</a></h4><p>Princess Sumaya University, Jordan</p></div>
                 </div>
-            </div>
-	    <div class="col-6 col-md-4 col-lg-3 org-col">
-				<div class="team-member">
-                    <img src="img/team/Camille.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://en.wikipedia.org/wiki/Camille_Mansour">Camille Mansour</a></h4>
-                    <p class="text-muted">Institute for Palestine Studies, Lebanon</p>
+        </div>
+
+        <div class="org-sub adv">Senior Advisory Board</div>
+        <div class="org-row">
+                <div class="org-card">
+                    <img src="img/team/khalil.PNG" alt="Khalil Simaan" loading="lazy">
+                    <div class="org-body"><h4><a target="_blank" rel="noopener" href="https://www.uva.nl/en/profile/s/i/k.simaan/k.simaan.html?cb">Khalil Simaan</a></h4><p>University of Amsterdam</p></div>
                 </div>
-            </div>
-            
-            <div class="col-6 col-md-4 col-lg-3 org-col">
-                <!--<div class="team-member">
-                    <img src="img/team/shadi.PNG" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://pure.kfupm.edu.sa/en/persons/shadi-abudalfa/">Shadi Abudalfa</a></h4>
-                    <p class="text-muted"> King Fahd University of Petroleum & Minerals (KFUPM).</p>
-                </div>-->
-				<div class="team-member">
-                    <img src="img/team/Ayat_Hamdan.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://www.dohainstitute.org/en/Pages/SearchPage.aspx?ACRPSAuthor=Ayat%20Hamdan&Path=https://www.dohainstitute.org/en&#k=#l=1033">Ayat Hamdan</a></h4>
-                    <p class="text-muted">Arab Center for Research and Policy Studies, Qatar</p>
+                <div class="org-card">
+                    <img src="img/team/bashar.jpg" alt="Bashar Nuseibeh" loading="lazy">
+                    <div class="org-body"><h4><a target="_blank" rel="noopener" href="https://www.citystgeorges.ac.uk/about/people/academics/bashar-nuseibeh">Bashar Nuseibeh</a></h4><p>University of London, UK</p></div>
                 </div>
-            </div>
-			
-			
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <!--<div class="team-member">
-                    <img src="img/team/terry.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://lclab.berkeley.edu/regier/">Terry Regier</a></h4>
-                    <p class="text-muted">University of California</p>
-                </div>-->
-				<div class="team-member">
-                    <img src="img/team/leila-farsakh.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://leilafarsakh.com/">Leila Farsakh</a></h4>
-                    <p class="text-muted">University of Massachusetts Boston, USA</p>
+                <div class="org-card">
+                    <img src="img/team/paul.jpg" alt="Paul Rayson" loading="lazy">
+                    <div class="org-body"><h4><a target="_blank" rel="noopener" href="https://www.lancaster.ac.uk/security-lancaster/people/paul-rayson">Paul Rayson</a></h4><p>Lancaster University, UK</p></div>
                 </div>
-            </div>
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <div class="team-member">
-                    <img src="img/team/khalid-alkhatib.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://scholar.google.com/citations?user=mcOX6PYAAAAJ&hl=en">Khalid Al-Khatib</a></h4>
-                    <p class="text-muted">University of Groningen, Netherlands</p>
+                <div class="org-card">
+                    <img src="img/team/Camille.jpg" alt="Camille Mansour" loading="lazy">
+                    <div class="org-body"><h4><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Camille_Mansour">Camille Mansour</a></h4><p>Institute for Palestine Studies, Lebanon</p></div>
                 </div>
-            </div>
-			<div class="col-6 col-md-4 col-lg-3 org-col">
-                <div class="team-member">
-                    <img src="img/team/basel-barakat.jpg" class="img-responsive img-circle" alt="" width="600" height="600">
-                    <h4><a href="https://scholar.google.com/citations?user=Nxk_QjgAAAAJ&hl=en">Basel Barakat</a></h4>
-                    <p class="text-muted">Goldsmiths, University of London, UK</p>
+                <div class="org-card">
+                    <img src="img/team/leila-farsakh.jpg" alt="Leila Farsakh" loading="lazy">
+                    <div class="org-body"><h4><a target="_blank" rel="noopener" href="https://leilafarsakh.com/">Leila Farsakh</a></h4><p>University of Massachusetts Boston, USA</p></div>
                 </div>
-            </div>
         </div>
     </div>
 </section>

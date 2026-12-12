@@ -251,17 +251,21 @@ For each task, a BERT-based model was fine-tuned using a large set of NLI-style 
                       the annotation guidelines
                     </a>
 
-                    <!-- Knowledge Graph Extraction: hidden for now. To show it, delete style="display:none;" below. -->
-                    <div id="knowledge-graph-extraction" style="display:none;">
-                      <br /><br />
-                      <span class="a-description">Knowledge Graph Extraction:</span><br /><br />
+                    <!-- Knowledge Graph Extraction: the diagram is collapsed by default; click the title to show it. -->
+                    <br /><br />
+                    <details id="knowledge-graph-extraction">
+                      <summary style="cursor: pointer">
+                        <span class="a-description">Knowledge Graph Extraction</span>
+                        (click to show)
+                      </summary>
+                      <br />
                       <img
                         loading="lazy"
                         src="../Images/text-to-knowledge-graph.webp"
                         alt="Text to Intelligence: entities and relations extracted from Arabic text form a knowledge graph linked to Wikidata"
                         style="max-width: 100%; height: auto"
                       />
-                    </div>
+                    </details>
                   </div>
                 </div>
               </div>

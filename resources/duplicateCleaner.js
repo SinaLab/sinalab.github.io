@@ -28,7 +28,7 @@ $(function() {
 
 			
 			$.ajax({
-				url: " https://ontology.birzeit.edu/sina/api/DuplicateCleaner/" + input + "/" + delimiter + "/" + ignoreLastLetterDiacs + "/" + ignoreShadda + "/" + ignorefirstLetterHamza + "/" + ignoreAL,
+				url: " https://sina.birzeit.edu/sina/v2/api/DuplicateCleaner/" + input + "/" + delimiter + "/" + ignoreLastLetterDiacs + "/" + ignoreShadda + "/" + ignorefirstLetterHamza + "/" + ignoreAL,
 				timeout: 3000,
 				success: function(data){
 					//$('#output').val(JSON.stringify(data));
